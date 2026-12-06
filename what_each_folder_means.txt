@@ -1,0 +1,23 @@
+docs:
+- business requests
+- architecture diagram
+- data dictionary
+- decisions to make
+
+
+sql/00_setup:
+- scripts that create the database and schemas
+
+sql/01_bronze, 02_silver, 03_gold:
+- 1 layer each
+- files names numbered by run order 
+- example -> 010_load_reseller_sales_sql
+
+sql/04_tests:
+- quality and reconciliation checks
+
+powerbi:
+- power bi report in .pbip (project) format
+
+scripts:
+- A script that runs all and any helper code

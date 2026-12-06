@@ -1,0 +1,27 @@
+# Database backups and data files: large, and not yours to redistribute
+*.bak
+*.mdf
+*.ldf
+*.ndf
+data/
+
+# Secrets and personal settings
+.env
+*.env
+config.local.*
+
+# Power BI: keep the .pbip project, skip local caches and binary files
+*.pbix
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Python and dbt (for the stretch steps)
+__pycache__/
+.venv/
+target/
+dbt_packages/
+logs/
+
+# Operating system clutter
+Thumbs.db
+.DS_Store
