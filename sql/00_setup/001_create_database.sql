@@ -1,0 +1,9 @@
+IF DB_ID('AW_Analytics') IS NULL CREATE DATABASE AW_Analytics;
+GO
+USE AW_Analytics;
+GO
+IF SCHEMA_ID('bronze') IS NULL EXEC('CREATE SCHEMA bronze;');
+IF SCHEMA_ID('silver') IS NULL EXEC('CREATE SCHEMA silver;');
+IF SCHEMA_ID('gold') IS NULL EXEC('CREATE SCHEMA gold;');
+IF SCHEMA_ID('audit') IS NULL EXEC('CREATE SCHEMA audit;');
+GO
